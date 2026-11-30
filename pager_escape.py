@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# pager-escape demo: get a real shell back out of a more/vim pager
+# pager-escape: get a real shell back out of a more/vim pager
 # usage: pager_escape.py <host> <port> <user> [--key KEY] [--password PASS] [-- cmd args]
 import argparse
 import pexpect
